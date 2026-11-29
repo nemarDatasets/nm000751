@@ -1,0 +1,5 @@
+{
+  "tx_wavelengths_nm": {
+    "Description": "Wavelength pair (nm) of this channel's transmitter, from the Oxysoft export header"
+  }
+}

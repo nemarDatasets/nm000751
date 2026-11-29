@@ -1,0 +1,7 @@
+name	type	source	detector	wavelength_nominal	units	status	description	tx_wavelengths_nm
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	n/a	good	Rx1-Tx1 O2Hb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	757/844
+S2_D1 hbo	NIRSCWHBO	S2	D1	n/a	n/a	good	Rx1-Tx2 O2Hb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	757/845
+S3_D1 hbo	NIRSCWHBO	S3	D1	n/a	n/a	good	Rx1-Tx3 O2Hb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	758/845
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	n/a	good	Rx1-Tx1 HHb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	757/844
+S2_D1 hbr	NIRSCWHBR	S2	D1	n/a	n/a	good	Rx1-Tx2 HHb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	757/845
+S3_D1 hbr	NIRSCWHBR	S3	D1	n/a	n/a	good	Rx1-Tx3 HHb (export trace label), concentration change; paper Table 1 reports O2Hb in micromolar	758/845

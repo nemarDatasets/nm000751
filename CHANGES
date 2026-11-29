@@ -1,0 +1,6 @@
+1.0.0 2026-11-29
+  - Spreadsheet columns converted to SNIRF; values unchanged.
+  - Time axis built from the 10 Hz rate in the export header; O2Hb samples missing at the end of a recording (shorter O2Hb column) written as NaN.
+  - Export header fields (Windows file paths, export and measurement dates and times) not copied.
+  - The 'avegage' column of the Oxy-Hb sheets (an across-column average added in the spreadsheet) is not converted.
+  - Supplement 1 (OSCE grading template, docx) and the clinical performance scores are not included.

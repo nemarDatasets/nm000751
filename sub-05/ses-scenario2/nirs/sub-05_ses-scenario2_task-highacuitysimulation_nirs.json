@@ -1,0 +1,13 @@
+{
+  "TaskName": "highacuitysimulation",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 6,
+  "NIRSSourceOptodeCount": 3,
+  "NIRSDetectorOptodeCount": 1,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 1695.6,
+  "Manufacturer": "Artinis Medical Systems",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

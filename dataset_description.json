@@ -1,0 +1,35 @@
+{
+  "Name": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jason Betson",
+    "Erich Christian Fein",
+    "David Long",
+    "Peter Horrocks"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/WL9HPY",
+      "DOI": "doi:10.7910/DVN/WL9HPY"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3352/jeehp.2024.21.38"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "Paper (doi:10.3352/jeehp.2024.21.38, Methods): 'A 6-channel continuous wave PortaLite MKII (Artinis Medical Systems) fNIRS system utilizes the modified Beer-Lambert law with an age-dependent differential pathlength to map O2Hb, HHb, and total Hb concentration changes' and 'Three channels each for O2Hb and HHb were acquired and processed via Oxysoft software ver. 3.2.72 (Artinis Medical Systems).' The release holds these Oxysoft O2Hb and HHb traces at 10 Hz (export header)."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 4 (claude-fnirs-intake4)",
+      "Description": "Format conversion of the Oxysoft traces in 'Dataset 1. Research data of this study..xlsb' (sheets Oxy-Hb S1/S2, DeOxy-Hb S1/S2) to one SNIRF file per participant and scenario; values unchanged; time axis from the 10 Hz sampling rate in the export header; export header fields (file paths, dates, times) not copied."
+    }
+  ],
+  "EthicsApprovals": [
+    "Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R)."
+  ]
+}
