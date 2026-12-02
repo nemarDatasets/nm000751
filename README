@@ -31,3 +31,16 @@ The SNIRF files open with mne.io.read_raw_snirf as hbo/hbr channels. Per-transmi
 Ethics statement, verbatim from Betson et al. 2024, J Educ Eval Health Prof 21:38 (doi:10.3352/jeehp.2024.21.38; Europe PMC PMC11717433), Methods, Ethics statement; the paper cites this record as its data:
 
 > Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R).
+
+## Citation and contact
+
+Jason Betson, Erich Christian Fein, David Long, Peter Horrocks. "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report". https://doi.org/10.7910/DVN/WL9HPY. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R)..
+
+## At a glance
+
+- 8 participant(s); 16 SNIRF recording(s); task(s): highacuitysimulation; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).

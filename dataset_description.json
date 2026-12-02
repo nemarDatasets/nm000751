@@ -1,7 +1,7 @@
 {
   "Name": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
@@ -13,7 +13,7 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.7910/DVN/WL9HPY",
-      "DOI": "doi:10.7910/DVN/WL9HPY"
+      "DOI": "10.7910/DVN/WL9HPY"
     }
   ],
   "ReferencesAndLinks": [
@@ -31,5 +31,6 @@
   ],
   "EthicsApprovals": [
     "Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R)."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite Jason Betson, Erich Christian Fein, David Long, Peter Horrocks. \"Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report\". https://doi.org/10.7910/DVN/WL9HPY, and this NEMAR deposit."
 }
