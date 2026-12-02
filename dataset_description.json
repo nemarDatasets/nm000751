@@ -1,7 +1,7 @@
 {
   "Name": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
@@ -13,10 +13,12 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.7910/DVN/WL9HPY",
-      "DOI": "10.7910/DVN/WL9HPY"
+      "DOI": "10.7910/DVN/WL9HPY",
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.7910/DVN/WL9HPY",
     "https://doi.org/10.3352/jeehp.2024.21.38"
   ],
   "GeneratedBy": [

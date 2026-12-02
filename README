@@ -1,7 +1,7 @@
 # Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report
 
-Source: doi:10.7910/DVN/WL9HPY (CC0-1.0). Authors as listed by the source: Jason Betson, Erich Christian Fein, David Long, Peter Horrocks.
-References: https://doi.org/10.3352/jeehp.2024.21.38
+Source: https://doi.org/10.7910/DVN/WL9HPY (Harvard Dataverse, Version 1.0, CC0-1.0). Authors as listed by the source: Jason Betson, Erich Christian Fein, David Long, Peter Horrocks.
+References: https://doi.org/10.7910/DVN/WL9HPY (source dataset v1.0); https://doi.org/10.3352/jeehp.2024.21.38 (associated article)
 
 Prefrontal fNIRS (Artinis PortaLite MKII, 3 channels over the right prefrontal cortex) recorded while eight final-year paramedicine students each completed two high-acuity clinical simulation scenarios (case study, Betson et al. 2024).
 
@@ -9,7 +9,7 @@ This BIDS-NIRS conversion holds 16 recording(s) from 8 participant label(s). Dat
 
 ## What the data are
 - 8 participants (source codes PO1-PO8 -> sub-01..sub-08, participants.tsv source_code); two sessions: ses-scenario1 and ses-scenario2 (sheets S1 and S2).
-- Per file: O2Hb and HHb for the three channels Rx1-Tx1, Rx1-Tx2, Rx1-Tx3 (6 channels), 10 Hz, continuous.
+- Per file: O2Hb and HHb for the three channels Rx1-Tx1, Rx1-Tx2, Rx1-Tx3 (6 channels), 10 Hz, continuous. This deposit contains research fNIRS recording signals only; Supplement 1 (OSCE grading template) and clinical performance or assessment scores are not included.
 - Values are Oxysoft concentration changes; the paper reports O2Hb in micromolar (Table 1). The SNIRF dataUnit is left empty.
 - In several recordings the release's O2Hb column is shorter than its HHb column (for example PO1 scenario 1, and the scenario 2 O2Hb sheet ends at the same spreadsheet row for several participants). The missing O2Hb tail is written as NaN, never as a value; scans.tsv gives o2hb_samples_in_source and hhb_samples_in_source for every file.
 
@@ -39,8 +39,8 @@ Jason Betson, Erich Christian Fein, David Long, Peter Horrocks. "Feasibility of 
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R)..
+- Ethics approvals recorded in dataset_description.json: Ethical approval was granted by the University of Southern Queensland’s Human Research Ethics Committee (HREC) on 26 August 2021 (reference number: H21REA158). Administrative review and ethics ratification were sought from the Australian Catholic University HREC and approved on 10 September 2021 (reference number: 2021-204R).
 
 ## At a glance
 
-- 8 participant(s); 16 SNIRF recording(s); task(s): highacuitysimulation; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 8 participant(s); 16 SNIRF recording(s); task(s): highacuitysimulation; device (sidecar): Artinis Medical Systems; sampling 10.0 Hz (conversion is signal-identical; details in What was changed in conversion above).

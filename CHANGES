@@ -1,3 +1,8 @@
+1.0.2 2026-12-02
+  - dataset_description.json: added exact source dataset DOI https://doi.org/10.7910/DVN/WL9HPY to ReferencesAndLinks alongside the article DOI https://doi.org/10.3352/jeehp.2024.21.38, and pinned SourceDatasets[0].Version to 1.0 (Harvard Dataverse v1.0), retaining CC0-1.0.
+  - README: listed source dataset v1.0 DOI alongside the article DOI, reiterated that this release contains research fNIRS recording signals only (no assessment or clinical scores), and fixed the At a glance section reference.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1). No data file changed.
+
 1.0.1 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
