@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from the right prefrontal cortex of eight final-year paramedicine students. Each student completed two high-acuity clinical simulation scenarios. The study assessed the feasibility of fNIRS for measuring cognitive load in simulation-based paramedicine education in Australia. This BIDS conversion provides oxygenated and deoxygenated hemoglobin traces as SNIRF files, converted from the original Oxysoft spreadsheet export.",
-  "methods_description": "Data were acquired with a 6-channel continuous-wave Artinis PortaLite MKII fNIRS system. Three channels were placed over the right prefrontal cortex, and O2Hb and HHb concentration changes were computed with the modified Beer-Lambert law in Oxysoft. The export header gives a 10 Hz sampling rate. Each of eight participants was recorded during two simulation scenarios, and the spreadsheet traces were converted to SNIRF with values unchanged.",
+  "description": "This dataset is a BIDS-NIRS conversion of prefrontal functional near-infrared spectroscopy recordings from eight final-year paramedicine students. Each student completed two high-acuity clinical simulation scenarios, and cognitive load was assessed through oxygenated and deoxygenated hemoglobin changes over three channels on the right prefrontal cortex. The data support a feasibility case report on using fNIRS to measure cognitive load in paramedicine education in Australia.",
+  "methods_description": "Recordings used a 6-channel continuous-wave Artinis PortaLite MKII fNIRS system placed over the right prefrontal cortex. Oxysoft software applied the modified Beer-Lambert law to derive O2Hb and HHb concentration changes, exported at 10 Hz. The spreadsheet traces were converted to one SNIRF file per participant and scenario with values unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,11 +19,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "cognitive load"
     },
     {
@@ -34,6 +29,11 @@
     },
     {
       "term": "prefrontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2330bfc4d14b82900d7177eda586e0ebf4e60a4bab5f0530ec361b8e1d712db0"
+  "source_hash": "c9dc2a5cb9656b36771f7c2032b8f9e5e841a7d55e89fabe038296b1c8e0bfd5"
 }
