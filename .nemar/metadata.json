@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
-  "description": "This dataset is a BIDS-NIRS conversion of prefrontal functional near-infrared spectroscopy recordings from eight final-year paramedicine students. Each student completed two high-acuity clinical simulation scenarios, and cognitive load was assessed through oxygenated and deoxygenated hemoglobin changes over three channels on the right prefrontal cortex. The data support a feasibility case report on using fNIRS to measure cognitive load in paramedicine education in Australia.",
-  "methods_description": "Recordings used a 6-channel continuous-wave Artinis PortaLite MKII fNIRS system placed over the right prefrontal cortex. Oxysoft software applied the modified Beer-Lambert law to derive O2Hb and HHb concentration changes, exported at 10 Hz. The spreadsheet traces were converted to one SNIRF file per participant and scenario with values unchanged.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from eight final-year paramedicine students, each completing two high-acuity clinical simulation scenarios in Australia. Signals were acquired with a 6-channel Artinis PortaLite MKII over the right prefrontal cortex to assess the feasibility of fNIRS for measuring cognitive load. This BIDS dataset is a signal-identical SNIRF conversion of the Harvard Dataverse release, holding oxygenated and deoxygenated hemoglobin traces at 10 Hz.",
+  "methods_description": "A continuous-wave Artinis PortaLite MKII fNIRS system with three channels (O2Hb and HHb) was placed over the right prefrontal cortex. Concentration changes were computed with the modified Beer-Lambert law and processed in Oxysoft. Recordings were sampled at 10 Hz according to the export header, one per participant and scenario.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -68,9 +68,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c9dc2a5cb9656b36771f7c2032b8f9e5e841a7d55e89fabe038296b1c8e0bfd5"
+  "source_hash": "0a1df83d899c691056f15d42d8c40f53f4cb0f2d15f9c2f2b4da788c2b514e04"
 }
