@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from eight final-year paramedicine students, each completing two high-acuity clinical simulation scenarios. Three channels over the right prefrontal cortex recorded oxygenated and deoxygenated hemoglobin concentration changes at 10 Hz to assess the feasibility of measuring cognitive load during simulation-based education. This BIDS-NIRS (SNIRF) conversion preserves the values from the original release.",
+  "methods_description": "A 6-channel continuous-wave Artinis PortaLite MKII fNIRS system recorded O2Hb and HHb concentration changes using the modified Beer-Lambert law. The sensor was placed about 2 cm above the right eyebrow with inter-optode distances of 29, 35 and 41 mm. Data were processed in Oxysoft and converted to SNIRF with values unchanged.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Jason Betson": {
       "orcid": "0000-0002-9883-8586"
@@ -9,6 +14,28 @@
     "David Long": {},
     "Peter Horrocks": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "paramedicine education"
+    },
+    {
+      "term": "clinical simulation"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/WL9HPY",
@@ -31,47 +58,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Feasibility of utilizing a functional near-infrared spectroscopy to measure cognitive load of paramedicine students undertaking high-acuity clinical simulations in Australia: a case report",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "15.07 MB (17 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from eight final-year paramedicine students, each completing two high-acuity clinical simulation scenarios. Three channels over the right prefrontal cortex captured oxygenated and deoxygenated hemoglobin concentration changes at 10 Hz as an index of cognitive load. This BIDS derivative converts the original Oxysoft spreadsheet exports to SNIRF files, leaving the values unchanged.",
-  "methods_description": "Data were acquired with a 6-channel continuous-wave Artinis PortaLite MKII fNIRS system placed over the right prefrontal cortex, using the modified Beer-Lambert law. Oxysoft software produced O2Hb and HHb concentration changes for three channels. The spreadsheet exports were converted to one SNIRF file per participant and scenario.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "cognitive load"
-    },
-    {
-      "term": "paramedicine education"
-    },
-    {
-      "term": "clinical simulation"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "1d80c87b805c508d60d76e4a4fd88720cbc8cde37e94c9003efbff54ed9a2e7d"
+  "source_hash": "a9feddc781a3c8381c2f72f1e16289a310efea37ec193c38dbe8025c625100b9"
 }
